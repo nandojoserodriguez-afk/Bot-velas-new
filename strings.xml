@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bot Velas</string>
+    <string name="accessibility_description">Servicio de accesibilidad de Bot Velas para detectar la pantalla de Quotex. No ejecuta operaciones en esta versión base.</string>
+</resources>
